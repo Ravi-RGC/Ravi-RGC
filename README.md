@@ -20,12 +20,12 @@ Building projects with **SJR Team** | Passionate about Coding & Open Source
 
 ## 📫 Connect with me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ravi-ranjan-19252a361/) 
-✉️ Email:
+✉️ Email:ranjankumar05794@gmail.com
 
 ---
 
 ## 📊 GitHub Stats
-![manni0202's GitHub stats](https://github-readme-stats.vercel.app/api?username=satyam0202&show_icons=true&theme=radical)
+![Ravi-RGC's GitHub stats](https://github-readme-stats.vercel.app/api?username=Ravi-RGC&show_icons=true&theme=radical)
 
 ---
 
