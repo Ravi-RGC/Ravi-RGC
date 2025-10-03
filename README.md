@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Satyam Singh
+# 👋 Hi, I'm Ravi Ranjan
 
 **MCA Student at Chandigarh University**  
 Building projects with **SJR Team** | Passionate about Coding & Open Source
